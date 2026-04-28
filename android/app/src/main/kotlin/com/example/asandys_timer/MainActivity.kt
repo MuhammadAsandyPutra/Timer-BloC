@@ -1,0 +1,5 @@
+package com.example.asandys_timer
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
